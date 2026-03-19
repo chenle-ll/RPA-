@@ -1,0 +1,11 @@
+gldUsername: 测试
+gldPassword: password
+OAusername: 事业部测试001
+OApassword: 960614@cl
+handled: 郑志涛
+phone: 15797672792
+department: 华北局
+many: 4
+authorization_path: 
+selectType: ['1', '1-2']
+fengmian_path: C:\Users\admin\Downloads\rpa-server-dev\uploads\地基与基础分部工程专项施工方案.pdf

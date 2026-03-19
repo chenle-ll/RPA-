@@ -1,0 +1,35 @@
+# Python相关排除
+*.py[cod]  # Python 编译文件
+__pycache__/  # Python 缓存目录
+
+# 虚拟环境目录
+.venv/
+.env/
+.Cat/
+
+# 环境配置文件
+*.env
+__pycache__/
+
+# IDE项目设置
+.idea/
+.vscode/
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+*.pdf
+*.zip
+
+# 日志文件
+*.log
+
+# 临时文件
+*.swp
+*~
+
+# 个人化配置文件（示例）
+# config.yaml  # 项目配置文件（如果它含有敏感信息不希望分享）
+dist/
+download/
+build/

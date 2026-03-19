@@ -1,0 +1,11 @@
+OAusername: 事业部测试001
+OApassword: aa123456
+gldUsername: 测试
+gldPassword: password
+handled: 郑志涛
+phone: 13549805708
+department: 华北局
+many: 3
+selectType: ['2']
+fengmian_path: E:\pro\ocr\RPAServer\Server\uploads\结构加固工程分包专业施工方案.pdf
+authorization_path: E:\pro\ocr\RPAServer\Server\uploads\程序登录界面（初步设想）.pdf

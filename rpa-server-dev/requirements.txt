@@ -1,0 +1,6 @@
+falsk
+psutil
+selenium
+requests
+aiohttp
+python-docx

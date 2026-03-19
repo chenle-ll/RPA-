@@ -1,0 +1,1 @@
+.shudu{text-align:center}.sudoku-grid{display:grid;grid-template-columns:repeat(9,30px);grid-gap:2px;justify-self:center;margin-top:10px}.sudoku-row{display:contents}.sudoku-cell{width:30px;height:30px;display:flex;align-items:center;justify-content:center;border:1px solid black;font-size:20px}
